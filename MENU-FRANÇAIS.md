@@ -1,16 +1,11 @@
 A la carte :
-
 ENTREE :
 -	Huîtres
 -	Foie gras 
 -	Escargots
 -	Plateau de charcuterie
--	Salade de chèvre chaud
--	Salade niçoise
+-	Salade de chèvre chaud 
 -	Salade lyonnaise
--	Salade césar
-
-
 PLATS :
 -	Choucroute
 -	Raclette
@@ -18,33 +13,26 @@ PLATS :
 -	Fondue bourguignonne 
 -	Fondue savoyarde
 -	Magret de canard + gratin dauphinois
--	Croque-monsieur 
 -	Ratatouille
 -	Cuisses de grenouille
--	Quiche lorraine 
 -	Bœuf bourguignon
 -	Steak tartare
 -	Escalope milanaise
 
 FROMAGES :
--	Plateau tout fait savoyard
--	Autres
+-	Plateau
 
 DESSERTS :
--	Gateau basques
+-	Gâteaux basques
 -	Crêpes
--	Tarte aux pommes
--	Tartes tatins 
--	Profitéroles
--	Cannelet
+-	Tarte aux pommes 
 -	Fondant aux chocolats
 -	Millefeuilles
--	Glaces 
 -	Flan
--	Chouquette
 -	Crumble
 -	Tropézienne
 -	Charlotte aux fraises
+-	Café gourmand (cannelet + éclair au chocolat + chouquette + mini croissant)
 
 Menu breton :
 -	Douzaines de moules au persils
@@ -60,6 +48,24 @@ Menu breton :
 (+ suppléments chantilly &ou coulis de chocolat)
 
 Menu alsace - lorraine : 
+-	Tarte aux oignons 
 -	Flammenkueche (ou quiche lorraine) + salade verte
 -	Kouglof
--	
+
+Menu aquitaine : 
+-	Tarte basquaise 
+-	Confit de canard 
+-	Gateau basque
+Menu lyonnais : 
+-	Salade lyonnaise 
+-	Quenelle en sauces 
+-	Tarte tartin 
+Menu parisien :
+-	Salade + champignons de paris
+-	Croque-monsieur 
+-	Millefeuille
+
+Menu savoyard : 
+-	Plateau de charcuterie
+-	Fondue savoyarde
+-	Bugnes  
