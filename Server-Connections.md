@@ -1,5 +1,5 @@
 # Authentication
-Server: infobananan
+Server: infobanana
 Login: ww07
 Password: 5KX3LeRB
 
