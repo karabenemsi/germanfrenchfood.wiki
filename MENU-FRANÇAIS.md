@@ -58,10 +58,12 @@ Menu aquitaine :
 -	Tarte basquaise 
 -	Confit de canard 
 -	Gateau basque
+
 Menu lyonnais : 
 -	Salade lyonnaise 
 -	Quenelle en sauces 
 -	Tarte tartin 
+
 Menu parisien :
 -	Salade + champignons de paris
 -	Croque-monsieur 
