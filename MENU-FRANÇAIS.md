@@ -1,4 +1,5 @@
 A la carte :
+
 ENTREE :
 -	Huîtres
 -	Foie gras 
@@ -6,6 +7,7 @@ ENTREE :
 -	Plateau de charcuterie
 -	Salade de chèvre chaud 
 -	Salade lyonnaise
+
 PLATS :
 -	Choucroute
 -	Raclette
