@@ -10,7 +10,7 @@ Welcome to the germanfrenchfood wiki!
 Middle/High range Restaurant, for all Ages. 
 
 # Positioning, tone :
-##Serious WebSite, need to be accessible to all interested customers, and address them in a neutral and professional way, to all web users.
+## Serious WebSite, need to be accessible to all interested customers, and address them in a neutral and professional way, to all web users.
 
 
 # Possible URL : 
