@@ -1,0 +1,1 @@
+In 2003, six friends German and French created GermanFrenchFood. They wanted to gives the possibility to everyone to take advantage of the food of their counties. GermanFrenchFood have the goal to permit to all people to discover all the specialties. GFF is happy to serve you their better recipes.
