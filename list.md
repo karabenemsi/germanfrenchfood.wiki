@@ -1,0 +1,7 @@
+-dish item
+-database conexion
+-german menus and dishes
+-database insertion
+-dishes detail page
+-put pdf
+-video section
